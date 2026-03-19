@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+dist/
+.venv/
+.env
+.dev.vars
+.DS_Store
+*.pdf
+__pycache__/

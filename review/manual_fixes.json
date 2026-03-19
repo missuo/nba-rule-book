@@ -1,0 +1,17 @@
+{
+  "global_replacements": [
+    {
+      "find": "out- of-bounds",
+      "replace": "out-of-bounds"
+    },
+    {
+      "find": "point - of - interruption",
+      "replace": "point-of-interruption"
+    },
+    {
+      "find": "Point - Direction",
+      "replace": "Point-Direction"
+    }
+  ],
+  "chunk_replacements": {}
+}
